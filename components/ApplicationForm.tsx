@@ -27,7 +27,7 @@ export default function ApplicationForm() {
     setStatus("loading");
 
     try {
-      const res = await fetch("https://formspree.io/hi@adekunlerotimi.com", {
+      const res = await fetch("https://formspree.io/f/xnjgedep", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
